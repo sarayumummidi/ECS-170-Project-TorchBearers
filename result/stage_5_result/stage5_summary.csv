@@ -1,0 +1,2 @@
+dataset,best_epoch,best_validation_loss,test_accuracy,macro_precision,macro_recall,macro_f1,training_nodes,validation_nodes,testing_nodes
+cora,183,0.8249896168708801,0.8066666666666666,0.8091996435877009,0.8066666666666668,0.8067609501099545,140,1518,1050

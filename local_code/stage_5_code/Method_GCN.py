@@ -3,7 +3,7 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-#to run this, run "run_stage5.py"
+#to run this, run "cora.py"
 class GraphConvolution(nn.Module):
 
     def __init__(self, input_dim, output_dim):
