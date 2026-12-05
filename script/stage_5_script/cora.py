@@ -22,7 +22,7 @@ def main():
             hidden_dim=16,
             learning_rate=0.01,
             weight_decay=5e-4,
-            max_epochs=200,
+            max_epochs=1000,
             patience=10,
         )
         results.append(result)
